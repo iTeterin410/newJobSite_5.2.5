@@ -1,5 +1,4 @@
-node -v: 24.10.0
-npm -v: 11.6.2
+5.2.5 URL-параметры и search-параметры
 
-GitHub - pages: https://aleksey056.github.io/newJobSite_5.2.5/vacancies
 
+https://iteterin410.github.io/newJobSite_5.2.5/vacancies
